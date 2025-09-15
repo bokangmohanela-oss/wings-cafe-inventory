@@ -1,0 +1,37 @@
+/* index.css - global styles */
+
+:root {
+  --primary-color: #333;
+  --secondary-color: #555;
+  --accent-color: #4caf50;
+  --background-color: #f7f7f7;
+  --card-bg: #fff;
+  --text-color: #222;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+}
+
+input, select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+}
